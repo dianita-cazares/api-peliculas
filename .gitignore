@@ -1,2 +1,2 @@
 node_modules/
-.env
+.envgit config --global user.email "tu_correo@ejemplo.com"
